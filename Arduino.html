@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title> something </title>
+</head>
+<style>
+    header {
+        position: fixed;
+        top: 0px;
+        text-align: center;
+        display: contents;
+    }
+
+    footer {
+        position: fixed;
+        bottom: 0px;
+        text-align: center;
+    }
+
+    .fundo {
+        width: 100%;
+        margin: auto;
+        display: flex;
+    }
+
+    .circulo {
+        background-color: #1F573D;
+        height: 320px;
+        width: 320px;
+        border-radius: 50%;
+        border: 20px solid #35A975;
+        display: inline-flex;
+        align-items: center;
+        flex-direction: column;
+    }
+
+    .quadrado {
+        display: flex;
+        flex-direction: column;
+        width: 280px;
+        margin: auto;
+    }
+
+    .cardUmidade {
+        background-color: #1F573D;
+        height: 320px;
+        width: 320px;
+        border-radius: 50%;
+        border: 20px solid #35A975;
+        display: inline-flex;
+        align-self: center;
+        flex-direction: column;
+    }
+
+
+    body {
+        background-color: #ACE8C3;
+        height: 100vh;
+        width: 100%;
+    }
+
+    img {
+        align-items: left;
+        position: relative;
+        right: 8px;
+        width: 100%;
+    }
+
+    header img {
+        top: -8px;
+    }
+
+    h1 {
+        color: #257149;
+        font-size: 85px;
+        align-self: center;
+    }
+</style>
+
+<body>
+    <header>
+
+        <img
+            src="C:\Users\isadora.rech\OneDrive - SKA AUTOMACAO DE ENGENHARIAS LTDA\Imagens\Capturas de tela\Captura de tela 2026-07-09 211305.png"><img>
+
+        <h1>C l i m a t i q u e</h1>
+        
+    </header>
+
+    <div class="fundo">
+        <div class="quadrado">
+
+
+            <div class="temperatura">
+                <span class="valor" id="valorTemperatura">27</span>
+                <span class="un">°C</span>
+            </div>
+            <span class="titulo">TEMPERATURA</span>
+            <span class="porta" id="portaTemperatura">pid 4</span>
+
+        </div>
+
+        <div class="quadrado">
+            <div class="umidade">
+                <span class="valor" id="valorUmidade">47</span>
+                <span class="un">%</span>
+            </div>
+            <span class="titulo">Umidade</span>
+            <span class="porta" id="portaUmidade">pid 5</span>
+        </div>
+
+    </div>
+
+    <footer>
+        <h4>Isadora Rech</h4>
+
+        <img
+            src="C:\Users\isadora.rech\OneDrive - SKA AUTOMACAO DE ENGENHARIAS LTDA\Imagens\Capturas de tela\Captura de tela 2026-07-09 211305.png">
+        <img>
+    </footer>
+</body>
+
+</html>
