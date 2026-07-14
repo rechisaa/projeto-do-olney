@@ -16,6 +16,8 @@
         position: fixed;
         bottom: 0px;
         text-align: center;
+        font-size: 35px;
+        color: #257149;
     }
 
     .fundo {
@@ -29,30 +31,31 @@
         height: 320px;
         width: 320px;
         border-radius: 50%;
-        border: 20px solid #35A975;
+        border: 30px solid #35A975;
         display: inline-flex;
         align-items: center;
         flex-direction: column;
+        margin-left: 340px;
+    }
+
+    .circulo2 {
+        background-color: #1F573D;
+        height: 320px;
+        width: 320px;
+        border-radius: 50%;
+        border: 30px solid #35A975;
+        display: inline-flex;
+        align-items: center;
+        flex-direction: column;
+        margin-right: 340px;
     }
 
     .quadrado {
         display: flex;
         flex-direction: column;
-        width: 280px;
+        width: 100px;
         margin: auto;
     }
-
-    .cardUmidade {
-        background-color: #1F573D;
-        height: 320px;
-        width: 320px;
-        border-radius: 50%;
-        border: 20px solid #35A975;
-        display: inline-flex;
-        align-self: center;
-        flex-direction: column;
-    }
-
 
     body {
         background-color: #ACE8C3;
@@ -64,11 +67,21 @@
         align-items: left;
         position: relative;
         right: 8px;
-        width: 100%;
     }
 
     header img {
+        align-items: left;
+        position: relative;
+        right: 8px;
+        width: 100%;
         top: -8px;
+    }
+
+    footer img {
+        align-items: left;
+        position: relative;
+        right: 8px;
+        height: 100%;
     }
 
     h1 {
@@ -76,38 +89,46 @@
         font-size: 85px;
         align-self: center;
     }
+
+    span {
+        color: #ACE8C3;
+        font-size: 30px;
+    }
+    
 </style>
 
 <body>
     <header>
 
         <img
-            src="C:\Users\isadora.rech\OneDrive - SKA AUTOMACAO DE ENGENHARIAS LTDA\Imagens\Capturas de tela\Captura de tela 2026-07-09 211305.png"><img>
+            src="C:\Users\isadora.rech\OneDrive - SKA AUTOMACAO DE ENGENHARIAS LTDA\Imagens\Capturas de tela\Captura de tela 2026-07-09 203539.png"><img>
 
         <h1>C l i m a t i q u e</h1>
-        
+
     </header>
 
     <div class="fundo">
-        <div class="quadrado">
+        <div class="circulo">
 
 
             <div class="temperatura">
-                <span class="valor" id="valorTemperatura">27</span>
+                <span class="valor">%%valorTemperatura%%</span>
                 <span class="un">°C</span>
             </div>
             <span class="titulo">TEMPERATURA</span>
-            <span class="porta" id="portaTemperatura">pid 4</span>
+            <span class="porta">%%portaTemperatura%%</span>
 
         </div>
 
-        <div class="quadrado">
+        <div class="quadrado"></div>
+
+        <div class="circulo2">
             <div class="umidade">
-                <span class="valor" id="valorUmidade">47</span>
+                <span class="valor">%%valorUmidade%%</span>
                 <span class="un">%</span>
             </div>
             <span class="titulo">Umidade</span>
-            <span class="porta" id="portaUmidade">pid 5</span>
+            <span class="porta">%%portaUmidade%%</span>
         </div>
 
     </div>
@@ -116,7 +137,7 @@
         <h4>Isadora Rech</h4>
 
         <img
-            src="C:\Users\isadora.rech\OneDrive - SKA AUTOMACAO DE ENGENHARIAS LTDA\Imagens\Capturas de tela\Captura de tela 2026-07-09 211305.png">
+            src="C:\Users\isadora.rech\OneDrive - SKA AUTOMACAO DE ENGENHARIAS LTDA\Imagens\Capturas de tela\Captura de tela 2026-07-09 203549.png">
         <img>
     </footer>
 </body>
